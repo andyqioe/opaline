@@ -9,6 +9,8 @@ Glass components for React, over an opal that the GPU draws.
 - **29 components.** Glisse has 23. Opaline adds Stone, Icon, Field, List, Badge and Toast.
 - **No work at rest.** The GPU draws only when something changes.
 
+For iPhone and iPad, use [Opaline for SwiftUI](https://github.com/andyqioe/opaline-swiftui). Both versions draw the same stone.
+
 | Black opal | Light opal |
 | --- | --- |
 | ![The glass bench in the dark theme](docs/images/lens_dark.jpg) | ![A cutting list on a pane of glass](docs/images/cuts_light.jpg) |
