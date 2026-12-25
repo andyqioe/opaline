@@ -151,6 +151,10 @@ The tests run in headless Chromium with a software GPU.
 
 Not tested: a real GPU, Safari, Firefox and a screen reader. Glisse uses a different method to blur the content below a bar in Safari.
 
-## License
+## Licenses
 
-Opaline has the [MIT license](LICENSE). It contains [Glisse](https://github.com/0kzh/glisse), the work of Kelvin Zhang, also with the MIT license. The typeface Geologica has the [SIL Open Font License](fonts/OFL.txt).
+Opaline has the [MIT license](LICENSE). It contains work of other people, with these licenses:
+
+- [Glisse](https://github.com/0kzh/glisse): MIT, Copyright (c) 2026 Kelvin Zhang. The build writes the notice into the files that contain Glisse.
+- [PCG3D](https://github.com/markjarzynski/PCG3D): MIT, Copyright 2020 Mark Jarzynski and Marc Olano. The noise in the stone uses this hash function. The notice is in [`noise.glsl`](src/shaders/noise.glsl).
+- Geologica: [SIL Open Font License](fonts/OFL.txt), Copyright 2020 The Geologisk Project Authors.

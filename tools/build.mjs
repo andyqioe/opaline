@@ -17,7 +17,7 @@ const LIBRARIES = ['react', 'react-dom'];
 const SCRIPT = { bundle: true, format: 'iife', jsx: 'automatic', charset: 'utf8', target: 'es2022' };
 const LIBRARY = { ...SCRIPT, entryPoints: ['src/index.ts'], loader: { '.glsl': 'text' } };
 const LICENSE = await readFile('node_modules/glisse/LICENSE', 'utf8');
-const NOTICE = `/*\nThis file contains Glisse, https://glisse.kelvinzhang.ca\n\n${LICENSE}*/`;
+const NOTICE = `/*!\nThis file contains Glisse, https://glisse.kelvinzhang.ca\n\n${LICENSE}*/`;
 
 /** A page loads this script. It writes all components to “window.Opaline”. */
 async function write_bundle(components) {
