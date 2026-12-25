@@ -151,6 +151,6 @@ The tests run in headless Chromium with a software GPU.
 
 Not tested: a real GPU, Safari, Firefox and a screen reader. Glisse uses a different method to blur the content below a bar in Safari.
 
-## Credits
+## License
 
-[Glisse](https://github.com/0kzh/glisse) is the work of Kelvin Zhang, with the MIT license. The typeface Geologica has the [SIL Open Font License](fonts/OFL.txt).
+Opaline has the [MIT license](LICENSE). It contains [Glisse](https://github.com/0kzh/glisse), the work of Kelvin Zhang, also with the MIT license. The typeface Geologica has the [SIL Open Font License](fonts/OFL.txt).
