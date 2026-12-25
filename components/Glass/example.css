@@ -1,0 +1,24 @@
+.glass_shelf { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space_4); inline-size: min(620px, 100%); }
+
+.glass_shelf > .lg-glass { display: grid; align-content: end; box-sizing: border-box; min-block-size: 104px; padding: var(--space_4); border-radius: var(--radius_card); }
+.glass_shelf strong { font-size: 16px; font-weight: 600; }
+.glass_shelf small { font-size: 13px; line-height: 18px; }
+.glass_shelf > .glass_large > strong { font-size: 28px; line-height: 36px; font-weight: 500; }
+
+.glass_shelf > .glass_lens {
+  --lg-blur: 0px;
+  --lg-glass: rgb(255 255 255 / 0.03);
+  --lg-glass-bend: 1.7;
+  --lg-glass-depth: 0.6;
+  --lg-glass-zoom: 1.25;
+  --lg-rim-shine: 0.9;
+  grid-column: 1 / -1;
+  justify-self: center;
+  inline-size: 168px;
+  block-size: 168px;
+  border-radius: 50%;
+}
+
+@media (max-width: 480px) {
+  .glass_shelf small { display: none; }
+}

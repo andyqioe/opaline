@@ -1,0 +1,60 @@
+/* Stone: the opal behind the page, and the lens that looks at it. */
+
+@property --stone_tone { syntax: '<number>'; inherits: false; initial-value: 1; }
+@property --stone_blur { syntax: '<number>'; inherits: false; initial-value: 1; }
+@property --stone_focus { syntax: '<number>'; inherits: false; initial-value: 1; }
+@property --stone_veil { syntax: '<color>'; inherits: false; initial-value: #5a66b8; }
+
+.opal_stone {
+  --stone_tone: 1;
+  --stone_veil: #5a66b8;
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  block-size: 100lvh;
+  pointer-events: none;
+  /* The CSS stone. The GPU image covers it. */
+  background:
+    radial-gradient(40% 34% at 24% 32%, rgb(199 143 198 / 0.55), transparent),
+    linear-gradient(140deg, transparent 38%, rgb(125 121 166 / 0.9) 46% 54%, transparent 64%),
+    linear-gradient(140deg, #6fa6e2, #7d86cf 46%, #4775e6 72%),
+    var(--stone);
+  transition:
+    --stone_tone 900ms linear,
+    --stone_veil 900ms linear,
+    --stone_blur 420ms cubic-bezier(0.22, 0.8, 0.24, 1),
+    --stone_focus 420ms cubic-bezier(0.22, 0.8, 0.24, 1);
+}
+
+[data-theme='dark'] .opal_stone {
+  --stone_tone: 0;
+  --stone_veil: #1c2065;
+  background:
+    linear-gradient(140deg, transparent 38%, rgb(24 60 110 / 0.9) 46% 54%, transparent 64%),
+    var(--stone);
+}
+
+/* Glisse bends the stone only when all of the glass is on the canvas. For this reason, the canvas is much taller than
+   the window, and the image stays in the middle. A pane that leaves the window is then still on the canvas. */
+.opal_stone > canvas {
+  position: absolute;
+  inset-block: -300lvh;
+  inline-size: 100%;
+  block-size: calc(100% + 600lvh);
+  object-fit: contain;
+}
+
+.opal_stone[data-boxed] { position: absolute; block-size: auto; }
+.opal_stone[data-boxed] > canvas { inset-block: 0; block-size: 100%; }
+
+/* A dialog takes the focus of the lens. */
+:root:has(.lg-dialog[open]) .opal_stone { --stone_focus: 0; }
+
+/* The 1 ms value keeps the transition events, and they start the new image. */
+@media (prefers-reduced-motion: reduce) {
+  .opal_stone { transition-duration: 1ms; }
+}
+
+@media (forced-colors: active) {
+  .opal_stone { display: none; }
+}

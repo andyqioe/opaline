@@ -1,0 +1,10 @@
+.stone_box {
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+  display: grid;
+  place-items: end center;
+  padding: var(--space_6);
+}
+
+.stone_box .lg-segmented { --lg-tab-width: 112px; }

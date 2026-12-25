@@ -1,0 +1,21 @@
+/* Badge: one or two words of status. */
+
+.opal_badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-sizing: border-box;
+  min-block-size: 28px;
+  padding: 0 12px 0 8px;
+  border-radius: var(--radius_pill);
+  background: color-mix(in srgb, currentColor 13%, transparent);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+.opal_badge > .opal_icon { inline-size: 16px; block-size: 16px; }
+.opal_badge[data-state='good'] { color: var(--good); }
+.opal_badge[data-state='warn'] { color: var(--warn); }
+.opal_badge[data-state='bad'] { color: var(--bad); }

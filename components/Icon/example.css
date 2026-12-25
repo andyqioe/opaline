@@ -1,0 +1,1 @@
+.icon_tray { display: grid; grid-template-columns: repeat(5, 20px); gap: var(--space_5); padding: var(--space_5); border-radius: var(--radius_card); }

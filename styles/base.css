@@ -1,0 +1,27 @@
+/* Page defaults, the type axis and the icon. */
+
+:root {
+  color-scheme: light;
+  /* The track of a scroll bar is transparent, so the glass shows below it. */
+  scrollbar-color: color-mix(in srgb, var(--ink) 50%, transparent) transparent;
+}
+
+[data-theme='dark'] { color-scheme: dark; }
+
+body {
+  margin: 0;
+  background: var(--stone);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 25px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Titles are in focus: the letters are sharp. */
+.display, .title, .heading, .figure { margin: 0; font-variation-settings: 'SHRP' 100; text-wrap: balance; }
+.figure { font-variant-numeric: tabular-nums; }
+.note { color: var(--ink_soft); }
+a { color: inherit; text-underline-offset: 0.2em; }
+
+.opal_icon { flex: none; inline-size: 20px; block-size: 20px; }

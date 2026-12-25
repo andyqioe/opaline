@@ -1,0 +1,9 @@
+/* Field: the label, the control and the help text. */
+
+.opal_field { display: grid; gap: var(--space_2); font-size: 15px; line-height: 20px; }
+.opal_field > label { font-weight: 500; }
+.opal_field > small { color: var(--ink_soft); font-size: 13px; line-height: 18px; }
+.opal_field > :is(.lg-input, .lg-select, .lg-combobox) { max-inline-size: none; }
+
+.opal_field[data-state='bad'] > small { color: var(--bad); }
+.opal_field[data-state='bad'] .lg-input { outline: 2px solid var(--bad); outline-offset: 1px; }

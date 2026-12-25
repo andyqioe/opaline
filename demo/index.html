@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Opaline glass bench</title>
+<meta name="claude:search" content="A live bench for Opaline, a glass design system for React. A GPU draws a blue opal, and the Glisse components (Apple Liquid Glass for the web) bend its light. Move a round lens across the opal and tune its size, bend, dispersion, zoom and frost. Look at each of the 29 components with its code: button, menu, tab bar, toolbar, sidebar, combobox, slider, dialog, modal, sheet and more. A cutting list shows them at work. Other names: glassmorphism, liquid glass, WebGL UI kit, component library.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  document.documentElement.dataset.theme ??= matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+</script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components/bundle.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<div id="root"></div>
+<script src="components/lib/react.production.min.js"></script>
+<script src="components/lib/react-dom.production.min.js"></script>
+<script src="components/bundle.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.toolbar_window { inline-size: min(620px, 100%); padding: var(--space_3) var(--space_3) var(--space_3) var(--space_5); }
+.toolbar_search { inline-size: 150px; }
+
+@media (max-width: 560px) {
+  .toolbar_search { display: none; }
+}

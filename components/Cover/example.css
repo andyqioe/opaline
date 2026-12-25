@@ -1,0 +1,39 @@
+/*
+  Blocks: one pane with the name, one round lens on the vein, and three controls. Ground: the stone.
+  Arrangement: name, lens and controls in one row, with a gap of space_5.
+  The Design System page always shows the cover at a width of 960 px, and makes the picture smaller on a phone.
+*/
+
+.cover {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr) 240px auto;
+  gap: var(--space_5);
+  align-items: center;
+  padding: var(--space_5);
+}
+
+.cover_name {
+  align-self: stretch;
+  display: grid;
+  align-content: space-between;
+  padding: var(--space_5);
+  border-radius: var(--radius_card);
+}
+
+.cover_name > * { margin: 0; }
+.cover_name > .display { font-size: 100px; line-height: 86px; letter-spacing: -4.6px; margin-inline-start: -4px; }
+
+.cover_lens {
+  --lg-blur: 0px;
+  --lg-glass: rgb(255 255 255 / 0.03);
+  --lg-glass-bend: 1.7;
+  --lg-glass-depth: 0.6;
+  --lg-glass-zoom: 1.3;
+  --lg-rim-shine: 0.9;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+.cover_parts { display: grid; gap: var(--space_5); }

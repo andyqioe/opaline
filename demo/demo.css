@@ -1,0 +1,99 @@
+/* The layout of the bench. All surfaces come from Opaline. */
+
+/* Shell */
+
+body { overflow: clip; }
+h1, h2, p { margin: 0; }
+output { font-variant-numeric: tabular-nums; }
+
+.bench.lg-sidebar-wrapper { block-size: 100dvh; min-block-size: 0; }
+
+.bench_bar {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 1;
+  padding: var(--space_4) var(--space_5);
+  padding-inline-start: calc(var(--space_5) + var(--lg-sidebar-trigger-room));
+}
+
+.bench_page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space_5);
+  box-sizing: border-box;
+  max-inline-size: 880px;
+  margin-inline: auto;
+  padding: 0 var(--space_5) var(--space_7);
+}
+
+.bench_name { font-size: 20px; font-weight: 600; line-height: 24px; font-variation-settings: 'SHRP' 100; }
+.bench_empty { padding: var(--space_2); }
+.bench_line { display: flex; gap: var(--space_3); align-items: center; }
+.bench_line > :last-child:not(:first-child) { margin-inline-start: auto; }
+.bench_row { display: flex; flex-wrap: wrap; gap: var(--space_3); }
+
+.pane {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space_4);
+  padding: var(--space_5);
+  border-radius: var(--radius_card);
+}
+
+.pane > .body { max-inline-size: 60ch; }
+.wide.wide { max-inline-size: none; }
+
+/* Code */
+
+.code_bar { display: flex; align-items: center; justify-content: space-between; }
+
+pre {
+  margin: 0;
+  overflow-x: auto;
+  font: 400 14px/22px ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Component page */
+
+.part_stage { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; border-radius: var(--radius_card); }
+.part_next { margin-inline-start: auto; }
+
+/* Lens page */
+
+.lens_area { position: relative; block-size: clamp(260px, calc(100dvh - 440px), 460px); }
+
+/* An interactive glass moves itself with “translate”, so the place of the lens is in “left” and “top”. */
+.round_lens {
+  --lg-glass: rgb(255 255 255 / 0.03);
+  position: absolute;
+  left: calc((1 + var(--lens_x)) * (50% - var(--lens_size) / 2));
+  top: calc((1 + var(--lens_y)) * (50% - var(--lens_size) / 2));
+  inline-size: var(--lens_size);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  cursor: grab;
+  touch-action: none;
+}
+
+.round_lens:active { cursor: grabbing; }
+.lens_intro { padding: var(--space_6); gap: var(--space_5); }
+
+.lens_knobs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space_4) var(--space_5); margin-block-end: var(--space_4); font-size: 15px; line-height: 20px; }
+.lens_knobs > label { display: grid; }
+.lens_knobs span { display: flex; justify-content: space-between; }
+
+/* Cutting list */
+
+.cut_form { display: grid; gap: var(--space_4); font-size: 15px; line-height: 20px; }
+
+/* Light page */
+
+.light_steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: var(--space_5) var(--space_6); margin: 0; padding: 0; list-style: none; }
+
+@media (max-width: 859px) {
+  .bench_bar { padding-inline: calc(var(--space_4) + var(--lg-sidebar-trigger-room)) var(--space_4); }
+  .bench_page { padding-inline: var(--space_4); }
+  .display { font-size: 44px; line-height: 46px; letter-spacing: -1px; }
+  .lens_intro { padding: var(--space_5); }
+}

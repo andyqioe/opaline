@@ -1,0 +1,48 @@
+{
+  "name": "opaline",
+  "version": "0.2.0",
+  "description": "The Glisse components for React, over an opal that a GPU draws.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andyqioe/opaline.git"
+  },
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/components/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./tokens.css": "./dist/tokens.css",
+    "./bundle.css": "./dist/components/bundle.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "prepare": "npm run build",
+    "build": "node tools/build.mjs",
+    "check": "tsc --noEmit && tsc --noEmit -p test",
+    "test": "node --test test/*.test.ts",
+    "screenshots": "node test/take_screenshots.ts"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/react": "18.3.33",
+    "@types/react-dom": "18.3.7",
+    "axe-core": "4.10.3",
+    "esbuild": "0.28.2",
+    "glisse": "1.0.2",
+    "playwright": "1.63.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "typescript": "7.0.2"
+  }
+}

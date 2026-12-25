@@ -1,0 +1,3 @@
+.scroll_window { inline-size: min(420px, 100%); block-size: 320px; }
+.scroll_window > .lg-toolbar { position: absolute; inset: 0 0 auto; z-index: 1; padding: 10px var(--space_3) 10px var(--space_5); }
+.scroll_window .opal_list { padding: 0 var(--space_5) var(--space_4); }

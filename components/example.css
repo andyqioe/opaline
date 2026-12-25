@@ -1,0 +1,33 @@
+/* The layout of the examples. All surfaces come from Opaline. */
+
+.example_row { display: flex; flex-wrap: wrap; gap: var(--space_3); align-items: center; justify-content: center; }
+.example_row > .lg-input { inline-size: 260px; }
+
+.example_pane {
+  display: grid;
+  gap: var(--space_4);
+  box-sizing: border-box;
+  inline-size: min(360px, 100%);
+  padding: var(--space_5);
+  border-radius: var(--radius_card);
+  font-size: 15px;
+  line-height: 20px;
+}
+
+/* The space for a list that opens below its control. */
+.example_drop { display: grid; justify-items: center; align-content: start; block-size: 256px; }
+.example_drop > .lg-combobox { inline-size: 260px; }
+
+.example_line { display: flex; gap: var(--space_3); align-items: center; }
+.example_line > :last-child:not(:first-child) { margin-inline-start: auto; }
+
+.example_window {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  inline-size: min(560px, 100%);
+  border-radius: var(--radius_card);
+  font-size: 15px;
+  line-height: 20px;
+}

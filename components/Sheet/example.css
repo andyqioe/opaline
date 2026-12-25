@@ -1,0 +1,2 @@
+.sheet_knob { display: grid; font-size: 15px; line-height: 20px; }
+.sheet_knob + .sheet_knob { margin-block-start: var(--space_3); }

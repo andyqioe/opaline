@@ -1,0 +1,7 @@
+/* List: rows of one kind on a pane. */
+
+.opal_list { display: grid; margin: 0; padding: 0; list-style: none; font-size: 15px; line-height: 20px; }
+.opal_list > li { display: flex; align-items: center; gap: var(--space_3); box-sizing: border-box; min-block-size: 56px; padding-block: var(--space_2); }
+.opal_list > li + li { border-block-start: 1px solid var(--line); }
+.opal_list_text { display: grid; flex: 1; min-inline-size: 0; font-weight: 500; }
+.opal_list_text > small { color: var(--ink_soft); font-size: 13px; font-weight: 400; line-height: 18px; }
